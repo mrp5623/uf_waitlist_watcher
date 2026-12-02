@@ -12,8 +12,9 @@ on a watched course's waitlist. It never logs in and never joins anything; you j
 | Checks stop running entirely (cron-job.org down, token expired, etc.) | healthchecks.io emails you after ~1 hour with no successful check |
 
 ## Setup
+**0. Create a GitHub account and fork the repo**
 
-**1. Telegram bot.** Message **@BotFather**, send `/newbot`, copy the token. Send your new bot any message,
+**1. Telegram bot.** Install Telegram on your phone and message **@BotFather**, send `/newbot`, copy the token. Send your new bot any message,
 then get your chat ID from `https://api.telegram.org/botYOUR_TOKEN/getUpdates` (`"chat":{"id":NUMBER`).
 
 **2. healthchecks.io.** Add a check with **Period: 15 minutes, Grace: 45 minutes** and copy its ping URL.
